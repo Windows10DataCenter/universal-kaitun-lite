@@ -1,0 +1,33 @@
+{
+ "_meta": {
+  "status": "needs_verification",
+  "note": "Lite does NOT automate gates. It detects the level cap, alerts, and probes the travel remotes."
+ },
+ "gates": [
+  {
+   "from": 1,
+   "to": 2,
+   "minLevel": 700,
+   "travelRemote": "TravelDressrosa",
+   "steps": [
+    "Reach Lv 700",
+    "Military Detective (Prison entrance) gives Key",
+    "Frozen Village cave: unlock brown door, defeat Ice Admiral",
+    "Experienced Captain (Middle Town docks) -> Second Sea"
+   ]
+  },
+  {
+   "from": 2,
+   "to": 3,
+   "minLevel": 1500,
+   "travelRemote": "TravelZou",
+   "steps": [
+    "Bartilo quest (Lv 850+): 50 Swan Pirates, Jeremy, 8-button symbol puzzle",
+    "Trevor needs a Blox Fruit worth 1,000,000+ Beli",
+    "Defeat Don Swan",
+    "King Red Head cell: rip_indra to 50% HP",
+    "Mr. Captain (Green Zone docks) -> Third Sea"
+   ]
+  }
+ ]
+}

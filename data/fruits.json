@@ -1,0 +1,345 @@
+{
+ "_meta": {
+  "source": "Universal Kaitun Lite reference (Update 31, verified 2026-12-26 by user+Gemini)",
+  "status": "needs_verification",
+  "note": "Prices are display data. 'internal' = the game's own Name from GetFruits/getInventoryFruits (format 'X-X' in Xenon). Fill it from dump_lite.lua if the game's internal names differ from display names (e.g. after renames). Config accepts display names only."
+ },
+ "fruits": [
+  {
+   "name": "Rocket",
+   "type": "Natural",
+   "rarity": "Common",
+   "beli": 5000,
+   "robux": 50,
+   "internal": null
+  },
+  {
+   "name": "Spin",
+   "type": "Natural",
+   "rarity": "Common",
+   "beli": 7500,
+   "robux": 75,
+   "internal": null
+  },
+  {
+   "name": "Blade",
+   "type": "Natural",
+   "rarity": "Common",
+   "beli": 30000,
+   "robux": 100,
+   "internal": null
+  },
+  {
+   "name": "Spring",
+   "type": "Natural",
+   "rarity": "Common",
+   "beli": 60000,
+   "robux": 180,
+   "internal": null
+  },
+  {
+   "name": "Bomb",
+   "type": "Natural",
+   "rarity": "Common",
+   "beli": 80000,
+   "robux": 220,
+   "internal": null
+  },
+  {
+   "name": "Smoke",
+   "type": "Elemental",
+   "rarity": "Common",
+   "beli": 100000,
+   "robux": 250,
+   "internal": null
+  },
+  {
+   "name": "Spike",
+   "type": "Natural",
+   "rarity": "Common",
+   "beli": 180000,
+   "robux": 380,
+   "internal": null
+  },
+  {
+   "name": "Flame",
+   "type": "Elemental",
+   "rarity": "Uncommon",
+   "beli": 250000,
+   "robux": 550,
+   "internal": null
+  },
+  {
+   "name": "Ice",
+   "type": "Elemental",
+   "rarity": "Uncommon",
+   "beli": 350000,
+   "robux": 750,
+   "internal": null
+  },
+  {
+   "name": "Sand",
+   "type": "Elemental",
+   "rarity": "Uncommon",
+   "beli": 420000,
+   "robux": 850,
+   "internal": null
+  },
+  {
+   "name": "Dark",
+   "type": "Elemental",
+   "rarity": "Uncommon",
+   "beli": 500000,
+   "robux": 950,
+   "internal": null
+  },
+  {
+   "name": "Eagle",
+   "type": "Beast",
+   "rarity": "Uncommon",
+   "beli": 550000,
+   "robux": 975,
+   "internal": null
+  },
+  {
+   "name": "Diamond",
+   "type": "Natural",
+   "rarity": "Uncommon",
+   "beli": 600000,
+   "robux": 1000,
+   "internal": null
+  },
+  {
+   "name": "Light",
+   "type": "Elemental",
+   "rarity": "Rare",
+   "beli": 650000,
+   "robux": 1100,
+   "internal": null
+  },
+  {
+   "name": "Rubber",
+   "type": "Natural",
+   "rarity": "Rare",
+   "beli": 750000,
+   "robux": 1200,
+   "internal": null
+  },
+  {
+   "name": "Ghost",
+   "type": "Natural",
+   "rarity": "Rare",
+   "beli": 940000,
+   "robux": 1275,
+   "internal": null
+  },
+  {
+   "name": "Magma",
+   "type": "Elemental",
+   "rarity": "Rare",
+   "beli": 960000,
+   "robux": 1300,
+   "internal": null
+  },
+  {
+   "name": "Quake",
+   "type": "Natural",
+   "rarity": "Legendary",
+   "beli": 1000000,
+   "robux": 1500,
+   "internal": null
+  },
+  {
+   "name": "Buddha",
+   "type": "Beast",
+   "rarity": "Legendary",
+   "beli": 1200000,
+   "robux": 1650,
+   "internal": null
+  },
+  {
+   "name": "Love",
+   "type": "Natural",
+   "rarity": "Legendary",
+   "beli": 1300000,
+   "robux": 1700,
+   "internal": null
+  },
+  {
+   "name": "Creation",
+   "type": "Natural",
+   "rarity": "Legendary",
+   "beli": 1400000,
+   "robux": 1750,
+   "internal": null
+  },
+  {
+   "name": "Spider",
+   "type": "Natural",
+   "rarity": "Legendary",
+   "beli": 1500000,
+   "robux": 1800,
+   "internal": null
+  },
+  {
+   "name": "Sound",
+   "type": "Natural",
+   "rarity": "Legendary",
+   "beli": 1700000,
+   "robux": 1900,
+   "internal": null
+  },
+  {
+   "name": "Phoenix",
+   "type": "Beast",
+   "rarity": "Legendary",
+   "beli": 1800000,
+   "robux": 2000,
+   "internal": null
+  },
+  {
+   "name": "Portal",
+   "type": "Natural",
+   "rarity": "Legendary",
+   "beli": 1900000,
+   "robux": 2000,
+   "internal": null
+  },
+  {
+   "name": "Lightning",
+   "type": "Elemental",
+   "rarity": "Legendary",
+   "beli": 2100000,
+   "robux": 2100,
+   "internal": null
+  },
+  {
+   "name": "Pain",
+   "type": "Natural",
+   "rarity": "Legendary",
+   "beli": 2300000,
+   "robux": 2200,
+   "internal": null
+  },
+  {
+   "name": "Blizzard",
+   "type": "Elemental",
+   "rarity": "Legendary",
+   "beli": 2400000,
+   "robux": 2250,
+   "internal": null
+  },
+  {
+   "name": "Gravity",
+   "type": "Natural",
+   "rarity": "Mythical",
+   "beli": 2500000,
+   "robux": 2300,
+   "internal": null
+  },
+  {
+   "name": "Mammoth",
+   "type": "Beast",
+   "rarity": "Mythical",
+   "beli": 2700000,
+   "robux": 2350,
+   "internal": null
+  },
+  {
+   "name": "T-Rex",
+   "type": "Beast",
+   "rarity": "Mythical",
+   "beli": 2700000,
+   "robux": 2350,
+   "internal": null
+  },
+  {
+   "name": "Dough",
+   "type": "Elemental",
+   "rarity": "Mythical",
+   "beli": 2800000,
+   "robux": 2400,
+   "internal": null
+  },
+  {
+   "name": "Shadow",
+   "type": "Natural",
+   "rarity": "Mythical",
+   "beli": 2900000,
+   "robux": 2425,
+   "internal": null
+  },
+  {
+   "name": "Gas",
+   "type": "Elemental",
+   "rarity": "Mythical",
+   "beli": 3200000,
+   "robux": 2500,
+   "internal": null
+  },
+  {
+   "name": "Spirit",
+   "type": "Natural",
+   "rarity": "Mythical",
+   "beli": 3400000,
+   "robux": 2550,
+   "internal": null
+  },
+  {
+   "name": "Tiger",
+   "type": "Beast",
+   "rarity": "Mythical",
+   "beli": 5000000,
+   "robux": 3000,
+   "internal": null
+  },
+  {
+   "name": "Yeti",
+   "type": "Beast",
+   "rarity": "Mythical",
+   "beli": 5000000,
+   "robux": 3000,
+   "internal": null
+  },
+  {
+   "name": "Magnet",
+   "type": "Natural",
+   "rarity": "Mythical",
+   "beli": 6000000,
+   "robux": 3500,
+   "internal": null
+  },
+  {
+   "name": "Venom",
+   "type": "Natural",
+   "rarity": "Mythical",
+   "beli": 6000000,
+   "robux": 3500,
+   "internal": null
+  },
+  {
+   "name": "Kitsune",
+   "type": "Beast",
+   "rarity": "Mythical",
+   "beli": 8000000,
+   "robux": 4000,
+   "internal": null
+  },
+  {
+   "name": "Control",
+   "type": "Natural",
+   "rarity": "Mythical",
+   "beli": 9000000,
+   "robux": 4000,
+   "internal": null
+  },
+  {
+   "name": "Dragon",
+   "type": "Beast",
+   "rarity": "Mythical",
+   "beli": 15000000,
+   "robux": 5000,
+   "internal": null
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+{
+ "_meta": {
+  "status": "needs_verification",
+  "note": "Costs from Lite reference. Remote args confirmed from Xenon: BuyHaki Geppo/Soru/Buso, KenTalk Buy."
+ },
+ "abilities": [
+  {
+   "id": "Geppo",
+   "display": "Air Jump",
+   "cost": 10000,
+   "call": [
+    "BuyHaki",
+    "Geppo"
+   ]
+  },
+  {
+   "id": "Buso",
+   "display": "Aura",
+   "cost": 25000,
+   "call": [
+    "BuyHaki",
+    "Buso"
+   ]
+  },
+  {
+   "id": "Soru",
+   "display": "Flash Step",
+   "cost": 100000,
+   "call": [
+    "BuyHaki",
+    "Soru"
+   ]
+  },
+  {
+   "id": "Ken",
+   "display": "Instinct V1",
+   "cost": 750000,
+   "call": [
+    "KenTalk",
+    "Buy"
+   ],
+   "minLevel": 300,
+   "requires": "Saber puzzle completed (manual in Lite)"
+  }
+ ]
+}

@@ -1,0 +1,97 @@
+{
+ "_meta": {
+  "updated": "2026-12-26",
+  "trust": "low - community trackers; unknown/expired codes just fail silently",
+  "note": "Edit this file on your host to push new codes to everyone without re-sharing the script."
+ },
+ "exp2x": [
+  {
+   "code": "SUB2GAMERROBOT_EXP1",
+   "minutes": 30
+  },
+  {
+   "code": "EASTEREXP",
+   "minutes": 20
+  },
+  {
+   "code": "SUB2CAPTAINMAUI",
+   "minutes": 20
+  },
+  {
+   "code": "Enyu_is_Pro",
+   "minutes": 20
+  },
+  {
+   "code": "Starcodeheo",
+   "minutes": 20
+  },
+  {
+   "code": "Sub2Fer999",
+   "minutes": 20
+  },
+  {
+   "code": "Magicbus",
+   "minutes": 20
+  },
+  {
+   "code": "JCWK",
+   "minutes": 20
+  },
+  {
+   "code": "kittgaming",
+   "minutes": 20
+  },
+  {
+   "code": "Bluxxy",
+   "minutes": 20
+  },
+  {
+   "code": "Axiore",
+   "minutes": 20
+  },
+  {
+   "code": "Sub2Daigrock",
+   "minutes": 20
+  },
+  {
+   "code": "Sub2NoobMaster123",
+   "minutes": 20
+  },
+  {
+   "code": "StrawHatMaine",
+   "minutes": 20
+  },
+  {
+   "code": "TantaiGaming",
+   "minutes": 20
+  },
+  {
+   "code": "TheGreatAce",
+   "minutes": 20
+  },
+  {
+   "code": "Sub2OfficialNoobie",
+   "minutes": 20
+  }
+ ],
+ "statReset": [
+  "KITT_RESET",
+  "SUB2GAMERROBOT_RESET1",
+  "Sub2UncleKizaru"
+ ],
+ "joke": [
+  "Bignews",
+  "fudd10_v2",
+  "Fudd10",
+  "CHANDLER"
+ ],
+ "disputed": [
+  "LIGHTNINGABUSE",
+  "1LOSTADMIN"
+ ],
+ "redeemAtLevel": 20,
+ "burnInSeas": [
+  1,
+  2
+ ]
+}
