@@ -25,8 +25,8 @@ getgenv().KaitunConfig = {
 		LevelEvery = 50,
 	},
 
-	Source = "https://raw.githubusercontent.com/YOU/REPO/main/", -- where data/*.json is fetched from
+	Source = "https://raw.githubusercontent.com/Windows10DataCenter/universal-kaitun-lite/main/", -- where data/*.json is fetched from
 	Debug = true,
 }
 
-loadstring(game:HttpGet("https://raw.githubusercontent.com/YOU/REPO/main/dist/kaitun.lua"))()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/Windows10DataCenter/universal-kaitun-lite/main/dist/kaitun.lua"))()
